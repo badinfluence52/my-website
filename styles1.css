@@ -1,0 +1,49 @@
+body {
+    background-color: black;
+    margin: 0;
+    color: white;
+    font-family: sans-serif;
+    margin-left: 5px;
+    scroll-behavior: smooth;
+}
+
+.buga {
+    text-align: center;
+
+}
+
+.bbb {
+    border: solid #ffffff 1px;
+    border-radius: 15px;
+
+}
+
+span {
+    font-weight: 100;
+    font-size: large;
+    font-family: sans-serif;
+    font-style: italic;
+    font-display: block;
+}
+
+.but {
+
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+
+button {
+    border: solid #ffffff 1,1px;
+    border-radius: 10px;
+    background-color: black;
+    color: #ffffff;
+}
+#BUGGA {
+    color: #2e0101;
+}
+#text {
+    border: solid white 1px;    
+    border-radius: 2px;
+}
